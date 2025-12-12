@@ -10,7 +10,6 @@ import java.util.regex.Pattern;
 
 public class TagCounter implements Serializable {
 
-    // Проста регулярка для HTML-тегів виду <tag ...>
     private static final Pattern TAG_PATTERN =
             Pattern.compile("<\\s*([a-zA-Z][a-zA-Z0-9]*)\\b[^>]*?>");
 

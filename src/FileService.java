@@ -8,10 +8,7 @@ public class FileService {
 
     private static final Pattern WORD_SPLIT = Pattern.compile("\\s+");
 
-    /**
-     * Завдання 1:
-     * Прочитати файл і знайти рядок з максимальною кількістю слів.
-     */
+
     public TextAnalysisResult findLineWithMaxWords(String filePath) throws IOException {
         Path path = Path.of(filePath);
         if (!Files.exists(path)) {
